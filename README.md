@@ -1,5 +1,35 @@
 # Phishing Email Investigation & Account Compromise
 
+![Project](https://img.shields.io/badge/Project-SOC_Investigation-blue)
+![Environment](https://img.shields.io/badge/Environment-Simulation-orange)
+![Focus](https://img.shields.io/badge/Focus-Phishing_Analysis-purple)
+![Severity](https://img.shields.io/badge/Severity-High-red)
+![Framework](https://img.shields.io/badge/Framework-MITRE_ATT%26CK-red)
+
+## Executive Summary
+
+| Investigation Metric | Result |
+|---|---|
+| Phishing Email Recipients | 12 |
+| User-Reported Phishing Emails | 1 |
+| Users Who Clicked the Phishing URL | 2 |
+| Users Who Submitted Credentials | 1 |
+| Denied MFA Requests | 2 |
+| Approved MFA Requests | 1 |
+| Compromised Accounts Identified | 1 |
+| Emails Opened During Unauthorized Session | 7 |
+| Customer Invoice PDFs Downloaded | 1 |
+| Externally Forwarded Emails | 2 |
+| Final Incident Severity | High |
+
+**Outcome:** Identified a simulated credential-phishing campaign resulting in Microsoft 365 account compromise, MFA abuse, unauthorized mailbox access, and external email disclosure. Documented containment, remediation, and further investigation recommendations.
+
+**Core Competencies:** Phishing Analysis · Email Security · Authentication Analysis · Incident Response · Microsoft 365 Security · MITRE ATT&CK
+
+[View Incident Report](report/phishing-email-incident-report.pdf) | [Investigation Notes](analysis/investigation-notes.md) | [Phishing Email Evidence](evidence/phishing-email.md)
+
+---
+
 ## Project Overview
 
 This project documents a simulated SOC investigation of a credential-phishing campaign impersonating Microsoft 365.
@@ -8,7 +38,7 @@ The investigation began with a user-reported phishing email and expanded into ca
 
 The incident was assessed as **High severity** and required account containment, credential remediation, session revocation, mailbox investigation, and additional follow-up to determine the impact of exposed information.
 
-> **Training Disclaimer:** This is a synthetic cybersecurity portfolio project. All organizations, employees, domains, IP addresses, email messages, and security events are fictional.
+> **Training Disclaimer:** This project documents a simulated SOC investigation using synthetic email evidence, authentication activity, and security events. No production systems, real customer data, or live accounts were compromised. Indicators are included for educational and analytical purposes.
 
 ## Investigation Objectives
 - Analyze the reported phishing email for suspicious indicators.
